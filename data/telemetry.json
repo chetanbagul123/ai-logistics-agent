@@ -1,0 +1,9 @@
+{
+    "model": "gemini",
+    "shipment_id": "SHP10045",
+    "carrier": "FedEx",
+    "destination": "Mumbai",
+    "delay_hours": 48,
+
+    "trajectory": []
+}

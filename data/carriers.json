@@ -1,0 +1,26 @@
+[
+    {
+        "name": "DHL",
+        "eta": 20,
+        "cost": 120,
+        "reliability": 95
+    },
+    {
+        "name": "BlueDart",
+        "eta": 24,
+        "cost": 100,
+        "reliability": 91
+    },
+    {
+        "name": "Delhivery",
+        "eta": 30,
+        "cost": 70,
+        "reliability": 83
+    },
+    {
+        "name": "UPS",
+        "eta": 18,
+        "cost": 130,
+        "reliability": 97
+    }
+]
